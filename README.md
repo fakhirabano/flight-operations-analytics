@@ -89,3 +89,7 @@ The charts on this page come from the original coursework, so the current dashbo
 - Delay causes are recorded by the airlines, and they show where delays grew, not why.
 - The delay-cause result comes from a sample and has not been confirmed on the full data.
 - The dataset has no aircraft schedules, crew or gate records, which would be needed to confirm a root cause.
+
+## Use of AI tools
+
+I used AI tools to help refine the team's Python code, resolve errors and work through bottlenecks, and to prepare this documentation. I reviewed the results and take responsibility for my contributions.
